@@ -1,0 +1,17 @@
+:host {
+    border: 2px solid green;
+    display: block;
+}
+
+.parent {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.parent span {
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    width: 30px;
+    text-align: center;
+}

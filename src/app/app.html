@@ -1,0 +1,12 @@
+<nav aria-label="breadcrumb">
+    <ul class="breadcrumb">
+        <li><a routerLink="/home"><mat-icon>home</mat-icon></a></li>
+        <li><a routerLink="groups">Groups</a></li>
+    </ul>
+    <button (click)="goToUrl()">Go</button>
+    <input type="text" [(ngModel)]="routerUrl">
+</nav>
+
+<div class="content" role="main">
+  <router-outlet></router-outlet>
+</div>

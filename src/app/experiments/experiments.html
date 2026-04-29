@@ -1,0 +1,16 @@
+<p appHighlight>experiments works!</p>
+<hr />
+
+<span style="margin-right: 10px;">Input here: </span>
+<strong>{{inputText()}}</strong>
+<hr />
+
+<div class="parent">
+    <span *ngFor="let item of items;">{{item}}</span>
+</div>
+<hr />
+
+<p>{{date | date:"yyyy-MM-d"}}</p>
+<hr />
+
+<p>{{ 1000000 | fileSizePipe :'MB'}}</p>
